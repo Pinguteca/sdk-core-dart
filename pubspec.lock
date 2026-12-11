@@ -109,10 +109,10 @@ packages:
     dependency: transitive
     description:
       name: conventional_commit
-      sha256: c40b1b449ce2a63fa2ce852f35e3890b1e182f5951819934c0e4a66254bc0dc3
+      sha256: dcf71b314b19f926fe27846323dabfdcbfb92d9dacb9092fdafdaf0208e188f8
       url: "https://pub.dev"
     source: hosted
-    version: "0.6.1+1"
+    version: "1.0.0"
   convert:
     dependency: transitive
     description:
@@ -261,10 +261,10 @@ packages:
     dependency: "direct dev"
     description:
       name: melos
-      sha256: "5fc1a858e3d90fdc42f2f423b95f901214bbc3d9e80c99125d9352f12453721d"
+      sha256: "81cbc946bd23415e1ff872a7f0c30cb0e87252a11d662adaa690fcd3adcedb45"
       url: "https://pub.dev"
     source: hosted
-    version: "7.8.2"
+    version: "8.10.2"
   meta:
     dependency: transitive
     description:
@@ -317,10 +317,10 @@ packages:
     dependency: transitive
     description:
       name: platform
-      sha256: a36d119c13416516a7b5913fbe8af8531e11633d784c550b2125f76c758524ec
+      sha256: "5d6b1b0036a5f331ebc77c850ebc8506cbc1e9416c27e59b439f917a902a4984"
       url: "https://pub.dev"
     source: hosted
-    version: "3.2.0"
+    version: "3.1.6"
   pool:
     dependency: transitive
     description:
