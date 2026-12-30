@@ -50,9 +50,9 @@ url_api = "https://api.github.com/repos/rhysd/actionlint/releases/assets/3849249
 provenance = "github-attestations"
 
 [[tools.copier]]
-version = "9.19.1"
+version = "9.19.2"
 backend = "pypi:copier"
-specifiers = ["9.19.1"]
+specifiers = ["9.19.2"]
 
 [[tools.hk]]
 version = "2.18.0"
